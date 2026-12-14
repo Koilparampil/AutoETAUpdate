@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AutoETAUpdate: program output, and input files with customer data (examples/ is tracked)
+reports/
+logs/
+/*.csv

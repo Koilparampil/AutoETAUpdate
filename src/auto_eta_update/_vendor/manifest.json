@@ -1,0 +1,29 @@
+{
+  "source": {
+    "repository": "https://github.com/Koilparampil/ETAutomationsAPI",
+    "branch": "build-program",
+    "commit": "489b25b3cb35c57e02659f253d3c58f829e00292",
+    "package": "src/eta_automations"
+  },
+  "files": {
+    "__init__.py": "019e46f231ef0d1dfef1d28852508188f7c3dfa0ed428f0fcbdb57e0206e4b02",
+    "auth.py": "3dca5196026b4fddfb05e828cb7e21d9a1ceca677aff454f863a8ca9bd40aabc",
+    "clock.py": "d18207db19dfe2aba248b7060aef2b8a27c8f342d407118e4214a202413bbd1c",
+    "config.py": "f2b69a39b440a680f0116b4c94993533e1f99f7e4c5771d05964836f6f6a7e49",
+    "errors.py": "f3fc5ace072a43a04cc699afaa1394055486dda19b43ae87c91e06387ba36f49",
+    "http.py": "1d76e77b3698eba35fc350fe10de0965f52aee20416e47591c2826cf84854e5b",
+    "logging_setup.py": "702b08e0e82ada7d8c89d16a8293df24cf627f79ce1e51bf34f4be2c90af6cb3",
+    "models.py": "c83219c361ec91da41840976783d74e38771c69b5daa9c88758cfdf42721074c",
+    "prompt.py": "01dc4b9060eedbd1a1ca8b1feca42010ac112b37f33b3af916311c8a3eb3ccaf",
+    "run_lock.py": "0140da68b833d547713561ef63334717e8958e62a90d9b6e744fa52f39cbf7d7",
+    "token_store.py": "29a6409559441dd6a255c536f533a2bb9484cd60cbaa3c7a4019e14e9b4687d5",
+    "ui.py": "3a43f30b7e0ecbb30de83997421b6a7e3a2584d52b560a670dbfea36f697d6de",
+    "qbo/__init__.py": "6ddf03398319c7cbb1b2265cf60641f2b6ad2d05ef586a98dfe248d323769246",
+    "qbo/auth.py": "6f7dc8de6e2bdeb5438638c27603ddc46f07b7845ad201fa34134a7e5ba3ec27",
+    "qbo/client.py": "3ad61e70dd87058da2baaf039067baca8d22c00e229fa57e82fd3e443860a8cf",
+    "qbo/email.py": "db6321e3ec7068de2e70ddc53d0a9b749e2a50ba702cce366463d53a3e03e0db",
+    "vship/__init__.py": "4b55692a8ea1f95acdfde4705915be79a8b8d51ce312996798effe86ead4bfe6",
+    "vship/client.py": "9c546266b89c5554ebfa1b59602aad833efe2c1ffdd93a727e78901ab4075076",
+    "vship/logic.py": "0da2d6f925334a340d5ae43892310a0205d7c4bc2a4de209b3f7ec1d900362b0"
+  }
+}

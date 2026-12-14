@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-eta-update"
+version = "1.0.0"
+description = "Write the ETAs of a CSV file into QuickBooks Online invoices and VShipCRM bookings - and nothing else"
+readme = "README.md"
+requires-python = ">=3.12"
+# The copied QuickBooks/VShip modules need exactly these two (no pandas: the business-day code is not copied).
+dependencies = [
+    "httpx>=0.28,<1",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "respx>=0.22",
+]
+
+[project.scripts]
+auto-eta-update = "auto_eta_update.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+auto_eta_update = ["_vendor/manifest.json"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["src/auto_eta_update/_vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/auto_eta_update"]
+exclude = ["src/auto_eta_update/_vendor/"]
+
+[[tool.mypy.overrides]]
+module = "auto_eta_update._vendor.*"
+ignore_errors = true

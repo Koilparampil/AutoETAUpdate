@@ -1,0 +1,4 @@
+# One line-ending convention for every checkout: the copied modules are compared byte for byte with their
+# source (tools/sync_vendor.py), and Python reads LF files on Windows without any trouble.
+* text=auto eol=lf
+*.bat text eol=crlf
